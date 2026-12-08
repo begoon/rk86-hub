@@ -49,6 +49,12 @@ npm пакеты:
 
 Исходники: <https://github.com/vpyk/emu80v4>
 
+## Radio86RK Emulator
+
+[Radio86RK Emulator](https://github.com/Alumolin/Radio86RK-Emulator) — настольный эмулятор «Радио-86РК» для Windows 11 x64 на C++20. Исполняет оригинальный «МОНИТОР» и машинный код КР580ВМ80А. Есть виртуальная клавиатура РК, отладчик с дизассемблером и примеры запуска программ и игр.
+
+[Выпуски](https://github.com/Alumolin/Radio86RK-Emulator/releases) · [Руководство](https://github.com/Alumolin/Radio86RK-Emulator/blob/main/README_RU.md)
+
 ## Монитор
 
 - <https://rk86.ru/monitor> - интерактивный справочник по [каноническому Монитору 32КБ](https://github.com/begoon/rk86-monitor)
